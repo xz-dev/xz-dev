@@ -1,6 +1,10 @@
 ## Hi there, I'm Xiangzhe 👋
 
-> Please closely looking for [GNU](gnu.org) and support it by your way for now.
+> Please be kind to each other, Closely looking for [GNU](gnu.org) and support it by your way for now.  
+> Otherwise, open source is merely [the exploitation of its participants](https://xzos.net/en/blog/system-does-not-reward-gap-fillers/).
+>
+> 请，对彼此友善，并密切关注 [GNU](gnu.org)，并以你力所能及的方式给予支持。  
+> 否则，开源不过是[对参与者的一种剥削](https://xzos.net/blog/system-does-not-reward-gap-fillers/)。
 
 > [!WARNING]
 > We can never obtain the very best through open source.
