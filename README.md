@@ -1,5 +1,13 @@
 ## Hi there, I'm Xiangzhe 👋
 
+> Please closely looking for [GNU](gnu.org) and support it by your way for now.
+
+> [!WARNING]
+> We can never obtain the very best through open source.
+> And in doing so, we end up ceding the best of what’s possible to the world of closed source.
+>
+> 我们永远无法通过开源获得最好的东西，且会把美好拱手给闭源
+
 > Open source is my passion and my creed. I stand by its power to transform the world.  
 >
 > 开源是爱好，更是信仰。我愿以开源之力推动世界改变。  
